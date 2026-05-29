@@ -11,9 +11,9 @@
   "author": "Microsoft",
   "license": "MIT",
   "dependencies": {
-    "@azure/msal-node": "^1.0.1",
-    "axios": "^0.19.2",
-    "express": "^4.17.1",
+    "@azure/msal-node": "^1.18.4",
+    "axios": "^1.16.1",
+    "express": "^4.22.2",
     "express-handlebars": "^4.0.4",
     "express-promise-router": "^4.0.1"
   }
