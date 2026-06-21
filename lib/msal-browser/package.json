@@ -75,7 +75,7 @@
     "chai-as-promised": "^7.1.1",
     "dotenv": "^8.2.0",
     "husky": "^3.0.9",
-    "jsdom": "^15.2.1",
+    "jsdom": "^29.1.1",
     "jsdom-global": "^3.0.2",
     "mocha": "^7.1.2",
     "nyc": "^15.0.0",
